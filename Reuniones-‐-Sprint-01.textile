@@ -1,4 +1,5 @@
-# **Bitácora 1ra Ceremonia - Sprint 1 (sprint Planning)**
+**Bitácora 1ra Ceremonia - Sprint 1 (sprint Planning)**
+**1ra Reunión**
 Fecha: 01/09/2023 Hora: 19:30Hs - 20:55Hs Lugar: Reunión en línea a través de Zoom
 Reunión Grabada: Sí
 Asistentes:
@@ -41,7 +42,7 @@ Hora: A definir
 Lugar: En línea
 
 
-# **2da Reunion**
+**2da Reunion**
 Fecha: 11/09/2023 Hora: 19:00Hs - 20:59hsHs Lugar: Reunión en línea a través de Zoom
 Reunión Grabada: No
 Asistentes:
