@@ -68,7 +68,9 @@ _Acciones Pendientes:_
 Cada miembro del equipo sigue completando sus issues asignadas.
 
 Próxima Reunión:
-Fecha: A definir
+Fecha: Sábado 23/09
 Hora: A definir
 Lugar: En línea
+
+**Nota: Si bien no realizamos la Dayli en si, todos los días estamos hablando por nuestro grupo de whatsapp sobre los avances del proyecto.**
 
