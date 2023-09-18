@@ -36,10 +36,15 @@ Verónica Ludemann coordinará la creación de un proyecto Kanban en GitHub.
 Cada miembro del equipo se encargará de comenzar a trabajar en las tareas relacionadas con sus respectivas responsabilidades en el Sprint 1.
 Se revisaran las historias de usuario creadas para poder crear las issues correspondientes que se verán reflejadas en la planilla adjuntada en la documentación.
 
+**_Nota/Aclaración: Gisele Lavisse sera la encargada en este sprint de realizar el diagrama DER y el diseño conceptual, lógico y físico de nuestra base de datos._**
+
 Próxima Reunión:
 Fecha: A definir
 Hora: A definir
 Lugar: En línea
+
+
+***
 
 
 **2da Reunion**
