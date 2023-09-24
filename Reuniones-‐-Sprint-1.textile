@@ -104,6 +104,7 @@ Revisamos responsividad
 Se hacen validaciones correspondientes
 Se termina de completar toda la documentación
 Se fusiona todo a la rama main
+Analizamos el avance del milestone
 
 _Acciones Pendientes:_
 Subir a github nuestra página.
