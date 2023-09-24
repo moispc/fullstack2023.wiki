@@ -3,4 +3,13 @@ Hola somos moispc, y en este caso realizamos un tienda virtual para venta de com
 En las siguientes paginas se encontraran detalladas las reuniones correspondientes a cada Sprint.
 El **esquema de BRANCHING** que usamos en este oportunidad es: **rama main** - **rama develop** - rama con el nombre de cada integrante del equipo.
 
+***
+
+    # Link al documento IEEE-830: https://docs.google.com/document/d/1Y8VymRa9y1gjoJygn-jjUfrTHopeTSB3/edit?usp=sharing&ouid=112844744323252161665&rtpof=true&sd=true
+
+    # Link plantilla "Historias de usuario": https://docs.google.com/spreadsheets/d/1-P7kijNSEghw2Fpmf6uR2RXg-ZQmlCaY/edit?usp=sharing&ouid=112844744323252161665&rtpof=true&sd=true
+
+    # Link Github pages: 
+
+
 
