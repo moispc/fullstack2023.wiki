@@ -79,3 +79,34 @@ Hora: A definir
 Lugar: En línea
 
 **Nota: Si bien no realizamos la Dayli en si, todos los días estamos hablando por nuestro grupo de whatsapp sobre los avances del proyecto.**
+
+
+***
+
+
+**Tercera y última reunión del Sprint - 1 (Revisión de Sprint)**
+Fecha: 23/09/2023 Hora: 20:00Hs - 21:30hs Lugar: Reunión en línea a través de Zoom
+Reunión Grabada: No
+Asistentes:
+Diego Guzmán
+Veronica Ludemann
+Tiziano Joaquín Mina
+Gisele Lavisse
+Marcelo Molina
+Rocio Garzón
+Carlos Alberto Nicolas Luna
+Jimena Galleguillo
+Luis Javier Garcia
+
+_Temas Discutidos:_
+Se muestran las tareas(issues) finalizadas, se revisan y se aprueban, también se revisan tareas que aun no se han podido finalizar
+Revisamos responsividad
+Se hacen validaciones correspondientes
+Se termina de completar toda la documentación
+Se fusiona todo a la rama main
+
+_Acciones Pendientes:_
+Subir a github nuestra página.
+
+_Próxima Reunión:_
+Fecha: A definir (_Se realizara Retrospectiva de Sprint y se comenzará con el sprint 2_)
