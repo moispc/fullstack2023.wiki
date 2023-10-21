@@ -44,3 +44,22 @@ Diego Guzmán - Veronica Ludemann - Tiziano Joaquín Mina - Gisele Lavisse - Car
 2. Mantener actualizada la documentación correspondiente 
 
 **Próxima Reunión**: Viernes 20/10 19hs (Reunión por Zoom)
+
+# **6ta Reunión - Sprint 2**
+Fecha: 20/10/2023 | Hora:19Hs | Lugar: Reunión en línea a través de Zoom |Reunión Grabada: No
+
+Asistentes:
+
+Diego Guzmán - Veronica Ludemann - Tiziano Joaquín Mina - Gisele Lavisse - Carlos Alberto Nicolas Luna - Jimena Galleguillo - Luis Javier Garcia
+
+_Temas Discutidos:_
+
+-Se muestran avances del proyecto
+
+-Se solucionan conflictos al intentar pasar validaciones.
+
+_Acciones Pendientes:_
+
+Actualizar cambios a Github pages
+
+**Nota: Habíamos avanzado mucho en el Sprint 1 por lo que en este sprint no tuvimos mayores complicaciones ni muchas tareas para realizar. Si hicimos varias correcciones y algunos arreglos en el codigo**
