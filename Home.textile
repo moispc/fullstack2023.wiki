@@ -11,7 +11,7 @@ El **esquema de BRANCHING** que usamos en este oportunidad es: **rama main** - *
 **Link plantilla "Historias de usuario"**: https://docs.google.com/spreadsheets/d/1-P7kijNSEghw2Fpmf6uR2RXg-ZQmlCaY/edit?usp=sharing&ouid=112844744323252161665&rtpof=true&sd=true
 
 
-**Link Github pages**: 
+**Link Github pages**: https://moispc.github.io/fullstack2023/
 
 
 
